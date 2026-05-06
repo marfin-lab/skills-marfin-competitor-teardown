@@ -22,7 +22,7 @@ Resposta em ~2min: 1-pager estruturado. [Veja exemplo](examples/example-output-p
 ### One-liner
 
 ```bash
-curl -sSL https://marfin.co/install.sh | sh -s competitor-teardown
+curl -sSL https://raw.githubusercontent.com/marfin-lab/skills/main/install.sh | sh -s competitor-teardown
 ```
 
 ### Manual
